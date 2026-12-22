@@ -56,18 +56,18 @@
       '<g transform="translate(46 228)"><circle r="32" fill="#5CFF9A" opacity=".15"/><g class="rune"><circle r="27" fill="none" stroke="#5CFF9A" stroke-width="3" stroke-dasharray="9 5"/><circle r="18" fill="none" stroke="#5CFF9A" stroke-width="2" stroke-dasharray="3 5"/></g><path d="M-9 0H9M0-9V9" stroke="#5CFF9A" stroke-width="2" opacity=".8"/></g>' +
       '<g transform="translate(154 228)"><circle r="32" fill="#5CFF9A" opacity=".15"/><g class="rune rev"><circle r="27" fill="none" stroke="#5CFF9A" stroke-width="3" stroke-dasharray="9 5"/><circle r="18" fill="none" stroke="#5CFF9A" stroke-width="2" stroke-dasharray="3 5"/></g><path d="M-9 0H9M0-9V9" stroke="#5CFF9A" stroke-width="2" opacity=".8"/></g>' +
     '</g>' +
-    // THE REFURBER: enormous, ripped, shirtless builder with a hi-vis harness, torn work shorts and a sledgehammer
+        // THE REFURBER: enormous, ripped, shirtless builder with a hi-vis harness, torn work shorts and a sledgehammer
     '<g data-k="build"><g transform="translate(100 308) scale(1.1) translate(-100 -308)">' +
       M('M56 200H100L98 240L92 252L96 262L66 262L62 250L56 236Z', '#6B5642') + M('M58 254Q58 244 64 244H96Q98 244 98 252L96 292H62Z', '#3DDC7A') +
       M('M60 288H100L106 304Q107 309 100 309H60Q54 309 56 303Z', '#3A2A1E') +
       '<path d="M32 126Q40 98 78 98H122Q160 98 168 126L148 212Q100 226 52 212Z" fill="#3DDC7A"/>' +
-      '<path d="M100 122V214" stroke="#3DDC7A" stroke-opacity=".95" stroke-width="2.8"/>' +
-      '<path d="M58 124Q80 112 98 130L98 152Q78 164 58 150ZM142 124Q120 112 102 130L102 152Q122 164 142 150Z" fill="#2FBF6A" fill-opacity=".16"/>' +
-      '<path d="M58 152Q78 164 98 152M102 152Q122 164 142 152" fill="none" stroke="#3DDC7A" stroke-opacity=".95" stroke-width="2.8"/>' +
-      '<path d="M84 168H98M102 168H116M82 184H98M102 184H118M82 200H98M102 200H118" stroke="#3DDC7A" stroke-opacity=".95" stroke-width="3.2" stroke-linecap="round"/>' +
-      '<path d="M44 130Q60 120 74 134M156 130Q140 120 126 134" fill="none" stroke="#3DDC7A" stroke-opacity=".9" stroke-width="2.6"/>' +
+      '<path d="M100 122V214" stroke="#176B3A" stroke-opacity=".95" stroke-width="2.8"/>' +
+      '<path d="M58 124Q80 112 98 130L98 152Q78 164 58 150ZM142 124Q120 112 102 130L102 152Q122 164 142 150Z" fill="#176B3A" fill-opacity=".16"/>' +
+      '<path d="M58 152Q78 164 98 152M102 152Q122 164 142 152" fill="none" stroke="#176B3A" stroke-opacity=".95" stroke-width="2.8"/>' +
+      '<path d="M84 168H98M102 168H116M82 184H98M102 184H118M82 200H98M102 200H118" stroke="#176B3A" stroke-opacity=".95" stroke-width="3.2" stroke-linecap="round"/>' +
+      '<path d="M44 130Q60 120 74 134M156 130Q140 120 126 134" fill="none" stroke="#176B3A" stroke-opacity=".9" stroke-width="2.6"/>' +
       M('M46 106Q10 100 6 146Q4 178 16 204L58 216L72 150Z', '#3DDC7A') +
-      M('M22 132Q40 146 34 184', 'none', 'stroke="#3DDC7A" stroke-opacity=".95" stroke-width="3"') + M('M14 168Q34 176 50 170', 'none', 'stroke="#3DDC7A" stroke-opacity=".9" stroke-width="2.6"') +
+      M('M22 132Q40 146 34 184', 'none', 'stroke="#176B3A" stroke-opacity=".95" stroke-width="3"') + M('M14 168Q34 176 50 170', 'none', 'stroke="#176B3A" stroke-opacity=".9" stroke-width="2.6"') +
       '<path d="M163 130H171V282H163Z" fill="#7A5230"/><path d="M138 102H196L200 108V136L196 140H138L134 136V108Z" fill="#8D9AA6"/><path d="M134 116H200V124H134Z" fill="#6D7A86"/>' +
       M('M8 200Q34 190 60 210Q62 234 34 238Q8 236 8 200Z', '#3DDC7A') +
       '<path d="M62 100L84 212L74 214L50 104ZM138 100L116 212L126 214L150 104Z" fill="#2FBF6A"/><path d="M68 150L80 150M120 150L132 150M72 180L82 180M118 180L128 180" stroke="#E8E8F0" stroke-width="4"/>' +
