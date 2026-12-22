@@ -56,7 +56,7 @@
       '<g transform="translate(46 228)"><circle r="32" fill="#5CFF9A" opacity=".15"/><g class="rune"><circle r="27" fill="none" stroke="#5CFF9A" stroke-width="3" stroke-dasharray="9 5"/><circle r="18" fill="none" stroke="#5CFF9A" stroke-width="2" stroke-dasharray="3 5"/></g><path d="M-9 0H9M0-9V9" stroke="#5CFF9A" stroke-width="2" opacity=".8"/></g>' +
       '<g transform="translate(154 228)"><circle r="32" fill="#5CFF9A" opacity=".15"/><g class="rune rev"><circle r="27" fill="none" stroke="#5CFF9A" stroke-width="3" stroke-dasharray="9 5"/><circle r="18" fill="none" stroke="#5CFF9A" stroke-width="2" stroke-dasharray="3 5"/></g><path d="M-9 0H9M0-9V9" stroke="#5CFF9A" stroke-width="2" opacity=".8"/></g>' +
     '</g>' +
-        // THE REFURBER: enormous, ripped, shirtless builder with a hi-vis harness, torn work shorts and a sledgehammer
+        // THE INCREDIBLE REFURBER: enormous, ripped, shirtless builder with a hi-vis harness, torn work shorts and a sledgehammer
     '<g data-k="build"><g transform="translate(100 308) scale(1.1) translate(-100 -308)">' +
       M('M56 200H100L98 240L92 252L96 262L66 262L62 250L56 236Z', '#6B5642') + M('M58 254Q58 244 64 244H96Q98 244 98 252L96 292H62Z', '#3DDC7A') +
       M('M60 288H100L106 304Q107 309 100 309H60Q54 309 56 303Z', '#3A2A1E') +
@@ -101,7 +101,7 @@
     { id: 'cap', c: 'cap', tag: "Abacus Assemble", name: 'CAPTAIN ABACUS', cap: 'Viewings. Refurbs. Refinances. He can do this all day', sub: 'Leading the Abacus team since 2019' },
     { id: 'iron', c: 'iron', tag: "Earth's Finest Property Builder", name: 'IRON FOUNDER', cap: 'Genius. Ex-engineer. Property developer. AI early adopter', sub: 'Some people see a run down house. Ray sees what it could become' },
     { id: 'stack', c: 'stack', tag: "Guardian of the Spreadsheet", name: 'DOCTOR STACK', cap: 'Ray sees 14,000,605 possible futures whenever he stacks a potential property', sub: 'Calm under pressure, patient with people, always three moves ahead' },
-    { id: 'build', c: 'build', tag: "Foreman of Fortune", name: 'THE REFURBER', cap: "That's my secret. I'm always refurbishing", sub: 'Walls come down. Value goes up' },
+    { id: 'build', c: 'build', tag: "Foreman of Fortune", name: 'THE INCREDIBLE REFURBER', cap: "That's my secret. I'm always refurbishing", sub: 'Walls come down. Value goes up' },
     { id: 'tower', c: 'tower', tag: "Protector of the Portfolio", name: 'BLACK TOWER', cap: "He didn't inherit a kingdom. He built one, property by property", sub: 'Abacus forever' }
   ];
 
