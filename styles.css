@@ -111,6 +111,9 @@ h1,h2,h3{font-weight:800;line-height:1.1}
 /* ---------- ray avatar ---------- */
 .ray{--skin:#D0985F}
 .ray .sk{fill:var(--skin)}
+.ray[data-c="build"] {
+  --skin: #3DDC7A;
+}
 .ray [data-k]{display:none}
 .ray[data-c="suit"] [data-k~="suit"],.ray[data-c="cap"] [data-k~="cap"],.ray[data-c="iron"] [data-k~="iron"],
 .ray[data-c="stack"] [data-k~="stack"],.ray[data-c="build"] [data-k~="build"],.ray[data-c="tower"] [data-k~="tower"]{display:inline}
@@ -254,4 +257,7 @@ h1,h2,h3{font-weight:800;line-height:1.1}
 @media (max-height:700px){
   .ray-slot svg.ray{height:calc(var(--u)*.5)}
   .rcap .sub{font-size:12px}
+}
+.ray[data-c="build"] .neck {
+  display: none;
 }
