@@ -58,15 +58,15 @@
     '</g>' +
     // THE REFURBER: enormous, ripped, shirtless builder with a hi-vis harness, torn work shorts and a sledgehammer
     '<g data-k="build"><g transform="translate(100 308) scale(1.1) translate(-100 -308)">' +
-      M('M56 200H100L98 240L92 252L96 262L66 262L62 250L56 236Z', '#6B5642') + M('M58 254Q58 244 64 244H96Q98 244 98 252L96 292H62Z', 'sk') +
+      M('M56 200H100L98 240L92 252L96 262L66 262L62 250L56 236Z', '#6B5642') + M('M58 254Q58 244 64 244H96Q98 244 98 252L96 292H62Z', '#3DDC7A') +
       M('M60 288H100L106 304Q107 309 100 309H60Q54 309 56 303Z', '#3A2A1E') +
-      '<path d="M32 126Q40 98 78 98H122Q160 98 168 126L148 212Q100 226 52 212Z" class="sk"/>' +
+      '<path d="M32 126Q40 98 78 98H122Q160 98 168 126L148 212Q100 226 52 212Z" fill="#3DDC7A"/>' +
       '<path d="M100 122V214" stroke="#3DDC7A" stroke-opacity=".95" stroke-width="2.8"/>' +
       '<path d="M58 124Q80 112 98 130L98 152Q78 164 58 150ZM142 124Q120 112 102 130L102 152Q122 164 142 150Z" fill="#2FBF6A" fill-opacity=".16"/>' +
       '<path d="M58 152Q78 164 98 152M102 152Q122 164 142 152" fill="none" stroke="#3DDC7A" stroke-opacity=".95" stroke-width="2.8"/>' +
       '<path d="M84 168H98M102 168H116M82 184H98M102 184H118M82 200H98M102 200H118" stroke="#3DDC7A" stroke-opacity=".95" stroke-width="3.2" stroke-linecap="round"/>' +
       '<path d="M44 130Q60 120 74 134M156 130Q140 120 126 134" fill="none" stroke="#3DDC7A" stroke-opacity=".9" stroke-width="2.6"/>' +
-      M('M46 106Q10 100 6 146Q4 178 16 204L58 216L72 150Z', 'sk') +
+      M('M46 106Q10 100 6 146Q4 178 16 204L58 216L72 150Z', '#3DDC7A') +
       M('M22 132Q40 146 34 184', 'none', 'stroke="#3DDC7A" stroke-opacity=".95" stroke-width="3"') + M('M14 168Q34 176 50 170', 'none', 'stroke="#3DDC7A" stroke-opacity=".9" stroke-width="2.6"') +
       '<path d="M163 130H171V282H163Z" fill="#7A5230"/><path d="M138 102H196L200 108V136L196 140H138L134 136V108Z" fill="#8D9AA6"/><path d="M134 116H200V124H134Z" fill="#6D7A86"/>' +
       M('M8 200Q34 190 60 210Q62 234 34 238Q8 236 8 200Z', '#3DDC7A') +
