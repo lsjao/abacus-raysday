@@ -99,7 +99,7 @@
 
   var HEROES = [
     { id: 'cap', c: 'cap', tag: "Abacus Assemble", name: 'CAPTAIN ABACUS', cap: 'Viewings. Refurbs. Refinances. He can do this all day', sub: 'Leading the Abacus team since 2019' },
-    { id: 'iron', c: 'iron', tag: "Earth's Finest Property Builder", name: 'IRON FOUNDER', cap: 'Genius. Ex-engineer. Property developer. AI early adopter', sub: 'Some people see a building. Ray sees what it could become' },
+    { id: 'iron', c: 'iron', tag: "Earth's Finest Property Builder", name: 'IRON FOUNDER', cap: 'Genius. Ex-engineer. Property developer. AI early adopter', sub: 'Some people see a run down house. Ray sees what it could become' },
     { id: 'stack', c: 'stack', tag: "Guardian of the Spreadsheet", name: 'DOCTOR STACK', cap: 'Ray sees 14,000,605 possible futures whenever he stacks a potential property', sub: 'Calm under pressure, patient with people, always three moves ahead' },
     { id: 'build', c: 'build', tag: "Foreman of Fortune", name: 'THE REFURBER', cap: "That's my secret. I'm always refurbishing", sub: 'Walls come down. Value goes up' },
     { id: 'tower', c: 'tower', tag: "Protector of the Portfolio", name: 'BLACK TOWER', cap: "He didn't inherit a kingdom. He built one, property by property", sub: 'Abacus forever' }
