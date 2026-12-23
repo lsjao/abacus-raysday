@@ -422,7 +422,10 @@
   function openModal(m, from) {
     opener = from;
     var html = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>';
-    if (m.image && m.type === 'photo') {
+    if (m.type === 'video' && m.video) {
+      html += '<video class="mvideo" controls playsinline preload="metadata"' + (m.poster ? ' poster="' + esc(m.poster) + '"' : '') + ' aria-label="' + esc('Video greeting from ' + m.from) + '"><source src="' + esc(m.video) + '" type="video/mp4"></video>' +
+        (m.image ? '<img class="mimg mgap" src="' + esc(m.image) + '" alt="' + esc('Photo from ' + m.from) + '" loading="lazy">' : '');
+    } else if (m.image && m.type === 'photo') {
       html += '<img class="mimg" src="' + esc(m.image) + '" alt="' + esc('Photo from ' + m.from) + '">' + (m.text ? '<p class="mcap">' + esc(m.text) + '</p>' : '') + '<p class="sig">' + esc(m.from) + '</p>';
     } else if (m.image && m.type === 'handwritten') {
       card.classList.add('hwcard');
@@ -430,7 +433,7 @@
     } else html += textBlock(m);
     body.innerHTML = html;
     var img = $('img', body);
-    if (img) img.addEventListener('error', function () { body.innerHTML = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>' + textBlock(m); });
+    if (img && m.type !== 'video') img.addEventListener('error', function () { body.innerHTML = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>' + textBlock(m); });
     var z = $('#zoom');
     if (z) z.addEventListener('click', function () { z.classList.toggle('z'); });
     var ink = $('#ink');
@@ -449,6 +452,7 @@
   }
   function closeModal() {
     if (modal.hidden) return;
+    var vd = $('video', body); if (vd) vd.pause();
     modal.hidden = true; body.innerHTML = ''; card.classList.remove('hwcard', 'hwdark');
     document.documentElement.style.overflow = '';
     if (opener) opener.focus();

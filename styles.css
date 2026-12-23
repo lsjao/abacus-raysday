@@ -176,6 +176,8 @@ h1,h2,h3{font-weight:800;line-height:1.1}
 .mtext{font-size:18px;line-height:1.65;white-space:pre-line}
 .sig{font-style:italic;font-weight:700;font-size:24px;color:#2B3A8A;margin-top:18px;line-height:1.2}
 .mimg{display:block;width:100%;height:auto;border-radius:12px;background:#eee}
+.mvideo{display:block;width:100%;max-height:70vh;max-height:70dvh;border-radius:12px;background:#000;object-fit:contain}
+.mgap{margin-top:18px}
 .mcap{margin-top:14px;font-size:16px;line-height:1.55}
 .zoom{overflow:auto;max-height:64vh;max-height:64dvh;border-radius:12px;touch-action:pan-x pan-y pinch-zoom;cursor:zoom-in;-webkit-overflow-scrolling:touch}
 .zoom .ink{width:100%;background:var(--ink,#16282E);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
