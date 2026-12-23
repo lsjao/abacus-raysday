@@ -178,8 +178,18 @@ h1,h2,h3{font-weight:800;line-height:1.1}
 .mimg{display:block;width:100%;height:auto;border-radius:12px;background:#eee}
 .mcap{margin-top:14px;font-size:16px;line-height:1.55}
 .zoom{overflow:auto;max-height:64vh;max-height:64dvh;border-radius:12px;touch-action:pan-x pan-y pinch-zoom;cursor:zoom-in;-webkit-overflow-scrolling:touch}
-.zoom img{display:block;width:100%;max-width:none;height:auto}
-.zoom.z{cursor:zoom-out}.zoom.z img{width:240%}
+.zoom .ink{width:100%;background:var(--ink,#16282E);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.zoom .ink img{display:block;width:100%;max-width:none;height:auto;visibility:hidden}
+.zoom.z{cursor:zoom-out}.zoom.z .ink{width:240%}
+.inktoggle{margin-top:10px;font:inherit;font-size:12px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+/* letters adapt their ink: dark on the cream card, light on the night card (also follows the viewer's dark mode) */
+.modal-card.hwcard{--ink:#16282E}
+.modal-card.hwcard.hwdark{background:#14183A;color:#F6F6F6;--ink:#F6F6F6}
+.modal-card.hwcard.hwdark .mname,.modal-card.hwcard.hwdark .zhint{color:var(--gold)}
+@media (prefers-color-scheme:dark){
+  .modal-card.hwcard:not(.hwdark){background:#14183A;color:#F6F6F6;--ink:#F6F6F6}
+  .modal-card.hwcard:not(.hwdark) .mname,.modal-card.hwcard:not(.hwdark) .zhint{color:var(--gold)}
+}
 .zhint{margin-top:8px;font-size:12px;color:#8a6d1c}
 
 /* ---------- finale ---------- */

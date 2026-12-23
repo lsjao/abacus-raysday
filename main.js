@@ -407,7 +407,7 @@
     var b = document.createElement('button');
     b.className = 'frame'; b.type = 'button';
     b.setAttribute('aria-haspopup', 'dialog');
-    var thumb = (m.image && m.type !== 'text') ? '<img src="' + esc(m.image) + '" alt="" loading="lazy">' : memberAvatar(i);
+    var thumb = (m.image && m.type === 'photo') ? '<img src="' + esc(m.image) + '" alt="" loading="lazy">' : memberAvatar(i);
     b.innerHTML = '<div class="mat"><div class="thumb">' + thumb + '</div><div class="nm">' + esc(m.from) + '</div><div class="open">Tap to open</div></div>';
     var im = $('img', b);
     if (im) im.addEventListener('error', function () { $('.thumb', b).innerHTML = memberAvatar(i); });
@@ -425,20 +425,31 @@
     if (m.image && m.type === 'photo') {
       html += '<img class="mimg" src="' + esc(m.image) + '" alt="' + esc('Photo from ' + m.from) + '">' + (m.text ? '<p class="mcap">' + esc(m.text) + '</p>' : '') + '<p class="sig">' + esc(m.from) + '</p>';
     } else if (m.image && m.type === 'handwritten') {
-      html += '<div class="zoom" id="zoom"><img src="' + esc(m.image) + '" alt="' + esc(m.text || 'Handwritten note from ' + m.from) + '"></div><p class="zhint">Tap to zoom, pinch on mobile.</p>';
+      card.classList.add('hwcard');
+      html += '<div class="zoom" id="zoom"><div class="ink" id="ink"><img src="' + esc(m.image) + '" alt="' + esc(m.text || 'Handwritten note from ' + m.from) + '"></div></div><p class="zhint">Tap the letter to zoom, pinch on mobile.</p><button class="inktoggle" id="inktoggle" type="button" aria-pressed="false">Switch to light ink</button>';
     } else html += textBlock(m);
     body.innerHTML = html;
     var img = $('img', body);
     if (img) img.addEventListener('error', function () { body.innerHTML = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>' + textBlock(m); });
     var z = $('#zoom');
     if (z) z.addEventListener('click', function () { z.classList.toggle('z'); });
+    var ink = $('#ink');
+    if (ink) {
+      var u = 'url("' + m.image.replace(/"/g, '%22') + '")';
+      ink.style.webkitMaskImage = u; ink.style.maskImage = u;
+      var tg = $('#inktoggle');
+      tg.addEventListener('click', function () {
+        var dk = card.classList.toggle('hwdark');
+        tg.setAttribute('aria-pressed', dk); tg.textContent = dk ? 'Switch to dark ink' : 'Switch to light ink';
+      });
+    }
     modal.hidden = false;
     document.documentElement.style.overflow = 'hidden';
     card.scrollTop = 0; card.focus();
   }
   function closeModal() {
     if (modal.hidden) return;
-    modal.hidden = true; body.innerHTML = '';
+    modal.hidden = true; body.innerHTML = ''; card.classList.remove('hwcard', 'hwdark');
     document.documentElement.style.overflow = '';
     if (opener) opener.focus();
   }
