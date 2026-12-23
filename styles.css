@@ -188,10 +188,7 @@ h1,h2,h3{font-weight:800;line-height:1.1}
 .modal-card.hwcard{--ink:#16282E}
 .modal-card.hwcard.hwdark{background:#14183A;color:#F6F6F6;--ink:#F6F6F6}
 .modal-card.hwcard.hwdark .mname,.modal-card.hwcard.hwdark .zhint{color:var(--gold)}
-@media (prefers-color-scheme:dark){
-  .modal-card.hwcard:not(.hwdark){background:#14183A;color:#F6F6F6;--ink:#F6F6F6}
-  .modal-card.hwcard:not(.hwdark) .mname,.modal-card.hwcard:not(.hwdark) .zhint{color:var(--gold)}
-}
+
 .zhint{margin-top:8px;font-size:12px;color:#8a6d1c}
 
 /* ---------- finale ---------- */

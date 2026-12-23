@@ -449,6 +449,9 @@
       var u = 'url("' + m.image.replace(/"/g, '%22') + '")';
       ink.style.webkitMaskImage = u; ink.style.maskImage = u;
       var tg = $('#inktoggle');
+      var sysDark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+      card.classList.toggle('hwdark', sysDark);
+      tg.setAttribute('aria-pressed', sysDark); tg.textContent = sysDark ? 'Switch to dark ink' : 'Switch to light ink';
       tg.addEventListener('click', function () {
         var dk = card.classList.toggle('hwdark');
         tg.setAttribute('aria-pressed', dk); tg.textContent = dk ? 'Switch to dark ink' : 'Switch to light ink';
