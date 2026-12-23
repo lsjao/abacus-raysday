@@ -423,8 +423,8 @@
     opener = from;
     var html = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>';
     if (m.type === 'video' && m.video) {
-      html += '<video class="mvideo" controls playsinline preload="metadata"' + (m.poster ? ' poster="' + esc(m.poster) + '"' : '') + ' aria-label="' + esc('Video greeting from ' + m.from) + '"><source src="' + esc(m.video) + '" type="video/mp4"></video>' +
-        (m.image ? '<img class="mimg mgap" src="' + esc(m.image) + '" alt="' + esc('Photo from ' + m.from) + '" loading="lazy">' : '');
+      html += '<video class="mvideo" controls playsinline preload="metadata" data-enc="' + esc(m.video) + '"' + (m.poster ? ' data-poster="' + esc(m.poster) + '"' : '') + ' aria-label="' + esc('Video greeting from ' + m.from) + '"></video>' +
+        (m.image ? '<img class="mimg mgap" data-enc="' + esc(m.image) + '" alt="' + esc('Photo from ' + m.from) + '">' : '');
     } else if (m.image && m.type === 'photo') {
       html += '<img class="mimg" src="' + esc(m.image) + '" alt="' + esc('Photo from ' + m.from) + '">' + (m.text ? '<p class="mcap">' + esc(m.text) + '</p>' : '') + '<p class="sig">' + esc(m.from) + '</p>';
     } else if (m.image && m.type === 'handwritten') {
@@ -434,6 +434,14 @@
     body.innerHTML = html;
     var img = $('img', body);
     if (img && m.type !== 'video') img.addEventListener('error', function () { body.innerHTML = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>' + textBlock(m); });
+    // resolve (and decrypt, if needed) media after the pop-up is built
+    var AM = window.ABACUS_MEDIA;
+    $$('[data-enc]', body).forEach(function (el) {
+      AM.resolve(el.dataset.enc).then(function (u) {
+        if (el.tagName === 'VIDEO') { el.src = u; if (el.dataset.poster) AM.resolve(el.dataset.poster).then(function (p) { el.poster = p; }); }
+        else el.src = u;
+      }, function () { body.innerHTML = '<h3 class="mname" id="modalName">' + esc(m.from) + '</h3>' + textBlock(m); });
+    });
     var z = $('#zoom');
     if (z) z.addEventListener('click', function () { z.classList.toggle('z'); });
     var ink = $('#ink');

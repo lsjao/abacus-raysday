@@ -273,3 +273,32 @@ h1,h2,h3{font-weight:800;line-height:1.1}
 .ray[data-c="build"] .neck {
   display: none;
 }
+/* ---------- passcode door ---------- */
+html.locked,html.locked body{overflow:hidden;height:100%}
+html.locked #story{visibility:hidden}
+.gate{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:transparent;overflow:hidden;touch-action:manipulation}
+.gate .door{position:absolute;top:0;bottom:0;width:50.2%;background:#10143A;transition:transform 1.2s cubic-bezier(.7,0,.2,1)}
+.gate .door::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 118px,rgba(226,210,147,.18) 118px 120px),radial-gradient(ellipse 80% 50% at 50% 50%,rgba(122,63,208,.25),transparent 70%)}
+.gate .door.l{left:0;border-right:3px solid var(--gold)}.gate .door.r{right:0;border-left:3px solid var(--gold)}
+.gate .seam{position:absolute;top:0;bottom:0;left:50%;width:6px;margin-left:-3px;background:#FFD76A;box-shadow:0 0 24px #FFD76A;opacity:.0;transition:opacity .4s}
+.gate.granted .seam{opacity:1}
+.gate .panel{position:relative;z-index:2;width:min(92vw,340px);padding:22px 20px 20px;text-align:center;background:rgba(10,13,38,.92);border:2px solid var(--gold);box-shadow:0 0 40px rgba(226,210,147,.25),inset 0 0 30px rgba(122,63,208,.2);transition:opacity .4s}
+.gate .emblem{width:54px;height:54px;display:block;margin:0 auto 8px}
+.gate h1{font-size:22px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.gate .clue{margin-top:6px;font-size:13px;font-weight:600;color:rgba(255,255,255,.75);letter-spacing:.04em}
+.gate .code{display:flex;justify-content:center;gap:14px;margin:18px 0 8px}
+.gate .code i{width:16px;height:16px;border:2px solid var(--gold);transform:rotate(45deg);transition:background .15s}
+.gate .code i.on{background:#FFD76A;box-shadow:0 0 10px #FFD76A}
+.gate .status{min-height:20px;font-size:13px;font-weight:800;letter-spacing:.12em;color:#fff}
+.gate .status.bad{color:#FF5A6E}.gate .status.good{color:#7CF0B0}
+.gate .keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.gate .keys button{font:inherit;font-size:22px;font-weight:700;color:#fff;background:#1B2152;border:1px solid rgba(226,210,147,.5);padding:14px 0;cursor:pointer;transition:background .12s,transform .08s}
+.gate .keys button:hover{background:#262E6E}.gate .keys button:active{transform:scale(.94);background:#3A2F7A}
+.gate .keys button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.gate .keys .fn{font-size:18px;color:var(--gold)}
+.gate.shake .panel{animation:gshake .45s}
+@keyframes gshake{0%,100%{transform:none}20%{transform:translateX(-10px)}40%{transform:translateX(10px)}60%{transform:translateX(-7px)}80%{transform:translateX(7px)}}
+.gate.granted .panel{opacity:0}
+.gate.open .door.l{transform:translateX(-101%)}.gate.open .door.r{transform:translateX(101%)}
+.gate.open .seam{opacity:0}
+.rm .gate .door,.rm .gate .panel{transition:none}

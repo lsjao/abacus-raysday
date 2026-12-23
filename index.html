@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="locked">
 <head>
 <meta charset="utf-8">
 <title>ABACUS: Ray's Day</title>
@@ -52,6 +52,18 @@
     </symbol>
   </defs>
 </svg>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="door l"></div><div class="door r"></div><div class="seam"></div>
+  <div class="panel">
+    <svg class="emblem" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" fill="#0A0D26" stroke="#E2D293" stroke-width="3"/><path d="M19 42L30 17L41 42M23.5 33H36.5" stroke="#FFD76A" stroke-width="5" fill="none" stroke-linejoin="miter"/></svg>
+    <h1 id="gateTitle">Enter passcode</h1>
+    <p class="clue">Clue: important date in DD/MM</p>
+    <div class="code" id="code" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="status" id="gateStatus" role="status" aria-live="polite"></p>
+    <div class="keys" id="keys"><button type="button" data-k="1" aria-label="1">1</button><button type="button" data-k="2" aria-label="2">2</button><button type="button" data-k="3" aria-label="3">3</button><button type="button" data-k="4" aria-label="4">4</button><button type="button" data-k="5" aria-label="5">5</button><button type="button" data-k="6" aria-label="6">6</button><button type="button" data-k="7" aria-label="7">7</button><button type="button" data-k="8" aria-label="8">8</button><button type="button" data-k="9" aria-label="9">9</button><button type="button" data-k="clr" aria-label="Clear" class="fn">C</button><button type="button" data-k="0" aria-label="0">0</button><button type="button" data-k="del" aria-label="Delete" class="fn">⌫</button></div>
+  </div>
+</div>
 
 <div id="story">
 
@@ -303,6 +315,7 @@
   </div>
 </div>
 
+<script src="gate.js"></script>
 <script src="messages.js"></script>
 <script src="main.js"></script>
 </body>
